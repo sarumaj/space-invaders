@@ -1,4 +1,6 @@
 FROM golang:latest AS builder
+# apt without a terminal: no debconf front end to try first (a build argument, not in the image).
+ARG DEBIAN_FRONTEND=noninteractive
 
 WORKDIR /usr/src/app
 
