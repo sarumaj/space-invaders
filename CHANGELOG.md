@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 0.5.3 - 2026-12-07
+
+### Fixed
+
+- **docker:** apt without a terminal in the image build
+
 ## 0.5.2 - 2026-11-16
 
 ### Dependencies
@@ -18,4 +24,3 @@ Unreleased section.
 - update module golang.org/x/net to v0.62.0 [SECURITY]
 - update module golang.org/x/text to v0.43.0
 - update all patch dependencies
-
