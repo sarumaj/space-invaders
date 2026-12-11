@@ -1,0 +1,10 @@
+# The images of this repository that the homelab runs or builds on, for the registry mirror bot
+# (HomeLab's docs/services/09_forgejo-ci.md#registry-mirror): the app panel starts
+# docker-compose.yml on apps (its database) and builds the Dockerfile there. The bot reads these
+# files at the default branch itself (FROM lines, Compose's image: lines) and keeps a copy of each
+# image in Forgejo's registry, which stands in when the image's own registry fails.
+---
+discover:
+  files:
+    - docker-compose.yml
+    - Dockerfile
