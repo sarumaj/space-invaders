@@ -4,10 +4,10 @@ go 1.26.10
 
 require (
 	github.com/Pallinder/go-randomdata v1.2.0
-	github.com/gin-contrib/cors v1.7.12
-	github.com/gin-contrib/gzip v1.2.11
-	github.com/gin-contrib/zap v1.1.12
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-contrib/cors v1.7.13
+	github.com/gin-contrib/gzip v1.2.12
+	github.com/gin-contrib/zap v1.1.13
+	github.com/gin-gonic/gin v1.13.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	go.uber.org/zap v1.28.0
 	golang.org/x/text v0.45.0
